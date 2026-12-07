@@ -137,20 +137,7 @@ I'm a **Full Stack Developer** focused on building responsive, scalable web appl
       <p><a href="https://github.com/Mansoorsk12/github-repo-explorer">Repository</a> &nbsp;·&nbsp; <a href="https://github-repo-explorer-eta-six.vercel.app">Live Demo</a></p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛒 MansoorMart Storefront</h3>
-      <p>Full-stack shopping platform featuring product search, category filtering, cart controls, Spring Boot REST API, JPA data layer, MySQL/H2 databases, and Docker.</p>
-      <p><strong>Tech Stack:</strong><br/><code>React.js</code> <code>JavaScript</code> <code>Axios</code> <code>Java 17</code> <code>Spring Boot 3</code> <code>Spring Data JPA</code> <code>MySQL</code> <code>H2 Database</code> <code>Docker</code> <code>Vite</code></p>
-      <p><a href="https://github.com/Mansoorsk12/Ecommerce-App">Repository</a> &nbsp;·&nbsp; <a href="https://ecommerce-app-khaki-zeta-36.vercel.app">Live Demo</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💼 Job Portal Web App</h3>
-      <p>Responsive multi-page job discovery portal developed during the Makos Infotech internship with company listings, saved jobs, dashboard views, and form validation.</p>
-      <p><strong>Tech Stack:</strong><br/><code>HTML5</code> <code>CSS3</code> <code>JavaScript (ES6+)</code> <code>Responsive Web Design</code> <code>Form Validation</code></p>
-      <p><a href="https://github.com/Mansoorsk12/job-portal">Repository</a> &nbsp;·&nbsp; <a href="https://v0-job-portal-for-31.vercel.app">Live Demo</a></p>
-    </td>
-  </tr>
+ 
 </table>
 
 <details>
